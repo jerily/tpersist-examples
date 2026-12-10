@@ -1,6 +1,6 @@
 PREFIX ?= /usr/local
 TCLSH ?= tclsh
-pkgdir = $(DESTDIR)$(PREFIX)/lib/tpersist-examples0.1.8
+pkgdir = $(DESTDIR)$(PREFIX)/lib/tpersist-examples0.1.9
 
 .PHONY: install check
 install:

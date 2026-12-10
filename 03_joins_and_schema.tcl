@@ -10,7 +10,7 @@ set database [::tpersist::oo::Database new -database :memory:]
 try {
     $database create_table [db_define_table customers {
         id {type integer primary_key 1}
-        name {type text unique 1 not_null 1}
+        name {type varchar length 128 unique 1 not_null 1}
     }]
     set orders [db_define_table orders {
         id {type integer primary_key 1}

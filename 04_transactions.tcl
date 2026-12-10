@@ -8,7 +8,7 @@ namespace import ::tpersist::db_*
 
 set database [::tpersist::oo::Database new -database :memory:]
 try {
-    $database create_table [db_define_table accounts {name {type text primary_key 1} balance {type integer not_null 1}}]
+    $database create_table [db_define_table accounts {name {type varchar length 128 primary_key 1} balance {type integer not_null 1}}]
     set insert [$database insert accounts]
     $database transaction {
         $insert values {name Alice balance 100}
