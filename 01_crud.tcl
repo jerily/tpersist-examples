@@ -10,7 +10,7 @@ set db [db_connect -database :memory:]
 try {
     set users [db_define_table users {
         id {type integer primary_key 1 auto_increment 1}
-        name {type text not_null 1 unique 1}
+        name {type varchar length 128 not_null 1 unique 1}
         age {type integer not_null 1}
     }]
     db_create_table $db $users
